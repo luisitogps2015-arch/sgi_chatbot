@@ -1,0 +1,17 @@
+PROYECTO: Lanzamiento App Movil
+ESTADO: En desarrollo
+PLAZO: 30 de junio de 2026
+PRIORIDAD: Alta
+DETALLES: El equipo de disenadores termino la interfaz. El equipo de programacion esta integrando la pasarela de pagos.
+
+PROYECTO: Migracion Servidores
+ESTADO: En pausa
+PLAZO: 15 de julio de 2026
+PRIORIDAD: Media
+DETALLES: Pendiente de autorizacion presupuestaria para los nuevos servidores en la nube.
+
+PROYECTO: Auditoria de Seguridad
+ESTADO: Finalizado
+PLAZO: 10 de mayo de 2026
+PRIORIDAD: Alta
+DETALLES: Se completaron todas las pruebas de penetracion sin encontrar vulnerabilidades criticas.
